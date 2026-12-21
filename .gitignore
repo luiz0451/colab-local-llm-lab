@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Env & secrets
+.env
+.env.*
+!.env.example
+
+# Colab / Jupyter outputs
+*_output.ipynb
+.ipynb_checkpoints/
+outputs/
+
+# OS & editor
+.DS_Store
+.vscode/
+.idea/
